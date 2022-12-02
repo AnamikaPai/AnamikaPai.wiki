@@ -16,9 +16,14 @@ Here is my text.
 
 [anamikapaik@gmail.com](mailto:anamikapaik@gmail.com)
 
-### Heading 3
+### Image and Related Video
 ![Sample Text](https://github.com/AnamikaPai/AnamikaPai/blob/49fea00a09792531f166420e0c025c90c34499f5/NewImage.jpg)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=0fKg7e37bQE">
+         <img src="https://img.youtube.com/vi/Z-0fKg7e37bQE/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 
 

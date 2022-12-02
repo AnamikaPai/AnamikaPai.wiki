@@ -8,6 +8,8 @@ Here is my text.
 
 ## Heading 2
 
+[anamikapaik@gmail.com](mailto:anamikapaik@gmail.com)
+
 ### Heading 3
 
 

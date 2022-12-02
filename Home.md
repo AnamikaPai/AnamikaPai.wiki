@@ -1,4 +1,10 @@
-# Heading 1
+
+## Table of Contents
+1. [Introduction](#Introduction-to-computers)
+2. [Details](#Details-of-a-computer)
+
+
+# Introduction to computers
 
 |Content|Description|
 --- |---
@@ -6,7 +12,7 @@
 
 Here is my text. 
 
-## Heading 2
+## Details of a computer
 
 [anamikapaik@gmail.com](mailto:anamikapaik@gmail.com)
 

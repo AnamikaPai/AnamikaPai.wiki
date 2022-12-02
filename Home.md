@@ -11,6 +11,7 @@ Here is my text.
 [anamikapaik@gmail.com](mailto:anamikapaik@gmail.com)
 
 ### Heading 3
+![Sample Text](https://github.com/AnamikaPai/AnamikaPai/blob/main/DocWriter.txt)
 
 
 
